@@ -136,7 +136,7 @@ const METHODS = [
     oneLiner: "Organisms that degrade plastic where it sits — soil, water, sludge.",
     metrics: {
       processTemp: "Ambient",
-      processTime: "Up to 22 months (X-32, natural state)",
+      processTime: "Visible breakdown in ~5 days; full degradation being engineered down from months toward days/hours",
       throughput: "Pre-commercial (lab + pilot)",
       outputType: "CO2, water, biomass (no material recovered)",
       outputValue: "No resale value — funded by avoided cost",
@@ -147,13 +147,13 @@ const METHODS = [
       maturity: "Seed-stage R&D",
       yieldLoss: "N/A — removal, not recovery",
     },
-    scores: { speed: 25, cost: 60, quality: 10, readiness: 30, environmental: 100, scalability: 40 },
+    scores: { speed: 45, cost: 60, quality: 10, readiness: 30, environmental: 100, scalability: 40 },
     how: "Naturally occurring or engineered organisms degrade plastic in ambient conditions, with no collection, sorting, or preprocessing. The goal is removal of contamination, not material recovery.",
     handles: "Plastic already in the environment — including microplastics in water, soil, and sewage sludge that no collection system can retrieve.",
-    limits: "Slow (up to 22 months for X-32 in its natural state). Produces no recoverable material, so there is no resale to fund it. Field deployment is hard to control. Competes against fines and cleanup cost, not virgin prices.",
+    limits: "Produces no recoverable material, so there is no resale to fund it. Field deployment is hard to control. Competes against fines and cleanup cost, not virgin prices. The engineering work now is speed and field robustness, not whether it works.",
     players: "Breaking — Wyss Institute / Colossal spinout; organism X-32 degrades polyolefins, polyesters, polyamides; $10.5M seed (2024); backed by George Church, Don Ingber, Ben Lamm.",
     verdict: "The only category tackling plastic that has already escaped. A contamination problem, not a recycling one.",
-    stat: { big: "22 mo", label: "for X-32 to degrade plastic in its natural state" },
+    stat: { big: "Days", label: "for X-32 to start breaking plastic down" },
   },
 ];
 
